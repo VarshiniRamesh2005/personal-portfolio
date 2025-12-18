@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+.hero p {
+  color: #94a3b8;
+  margin: 0.8rem 0 1.5rem;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 0.65rem 1.3rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.primary {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+.secondary {
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* SECTIONS */
+.section {
+  padding: 2.5rem 10%;
+}
+
+.section h2 {
+  margin-bottom: 1rem;
+  color: #38bdf8;
+}
+
+.section h3 {
+  margin: 1.2rem 0 0.6rem;
+}
+
+.section p {
+  margin-bottom: 0.6rem;
+}
+
+/* SKILLS */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.8rem;
+}
+
+.skills-grid span {
+  background: #1e293b;
+  padding: 0.6rem;
+  text-align: center;
+  border-radius: 6px;
+}
+
+/* PROJECTS */
+.project-card {
+  background: #1e293b;
+  padding: 1.2rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.project-card .tech {
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+/* LISTS */
+ul {
+  padding-left: 1.2rem;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1.2rem;
+  background: #020617;
+  color: #94a3b8;
+  margin-top: 1rem;
+}
+
+a {
+  color: #38bdf8;
+}
