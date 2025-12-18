@@ -19,5 +19,6 @@ Designed with a clean dark theme to showcase projects, skills, and achievements.
 ## GitHub
 https://github.com/VarshiniRamesh2005
 
-## Live Demo
-(To be added after Netlify deployment)
+## 🌐 Live Demo
+https://varshini-ramesh-portfolio.netlify.app
+
